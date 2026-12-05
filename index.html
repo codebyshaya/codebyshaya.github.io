@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaiya Shamim — Front-End</title>
+<meta name="description" content="Shaiya Khan is a Front-End / Full-Stack Developer building fast, accessible, and thoughtfully designed web experiences. Available for freelance work.">
+<meta name="keywords" content="Shaiya Khan, frontend developer, full stack developer, web developer portfolio, JavaScript developer">
+<meta name="author" content="Shaiya Shamim">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shaiya Shamim — Front-End Developer">
+<meta property="og:description" content="Building fast, accessible, and thoughtfully designed web experiences. Available for freelance work.">
+<!-- <meta property="og:image" content="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80">
+<meta property="og:url" content="https://shaiyashamim.dev"> -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shaiya Khan — Front-End & Full-Stack Developer">
+<meta name="twitter:description" content="Building fast, accessible, and thoughtfully designed web experiences.">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⌘</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark">
+    <span class="loader__bracket">&lt;</span>
+    <span class="loader__name">Shaiya Shamim</span>
+    <span class="loader__bracket">/&gt;</span>
+  </div>
+  <div class="loader__bar"><span></span></div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"><span></span></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo" aria-label="Shaiya Shamim, home">
+      <span class="nav__logo-glyph">&lt;SS/&gt;</span>
+    </a>
+
+    <nav class="nav__tabs" aria-label="Primary">
+      <ul class="nav__list" id="navList">
+        <li><a href="#home" class="nav__link is-active" data-nav>home</a></li>
+        <li><a href="#about" class="nav__link" data-nav>about</a></li>
+        <li><a href="#skills" class="nav__link" data-nav>skills</a></li>
+        <!-- <li><a href="#projects" class="nav__link" data-nav>projects</a></li> -->
+        <li><a href="#experience" class="nav__link" data-nav>experience</a></li>
+        <li><a href="#services" class="nav__link" data-nav>services</a></li>
+        <!-- <li><a href="#blog" class="nav__link" data-nav>notes</a></li> -->
+        <li><a href="#contact" class="nav__link" data-nav>contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+      <a href="#resume" class="btn btn--ghost btn--sm">
+        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Resume
+      </a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu --> 
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" data-nav>home</a></li>
+      <li><a href="#about" data-nav>about</a></li>
+      <li><a href="#skills" data-nav>skills</a></li>
+      <!-- <li><a href="#projects" data-nav>projects</a></li> -->
+      <li><a href="#experience" data-nav>experience</a></li>
+      <li><a href="#services" data-nav>services</a></li>
+      <!-- <li><a href="#blog" data-nav>notes</a></li> -->
+      <li><a href="#contact" data-nav>contact</a></li>
+      <li><a href="#resume" data-nav>resume</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__inner">
+    <div class="hero__content" data-reveal>
+      <span class="badge">
+        <span class="badge__dot"></span> Available for Freelance
+      </span>
+
+      <h1 class="hero__title">
+        Hi, I'm <span class="hero__name">Shaiya Shamim</span>
+      </h1>
+
+      <div class="hero__typing" aria-live="polite">
+        <span class="hero__typing-prefix">const role =</span>
+        <span class="hero__typing-text" id="typingText"></span><span class="hero__caret" aria-hidden="true">&nbsp;</span>
+      </div>
+
+      <p class="hero__desc">
+        I design and build clean, fast, and accessible web experiences —
+        from pixel-perfect interfaces to full-stack applications. Currently
+        turning coffee into code and ideas into shipped products.
+      </p>
+
+     <div class="footer__social">
+  <a href="https://github.com/codebyshaya" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
+  </a>
+
+  <a href="https://www.fiverr.com/design_by_shaya" target="_blank" rel="noopener noreferrer" aria-label="Fiverr">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M18.6 6.2h-5.3v-2h1.8c.7 0 1.2-.5 1.2-1.1S15.8 2 15.1 2h-3.4c-.7 0-1.2.5-1.2 1.1v3.1H8.7c-.7 0-1.2.5-1.2 1.2s.5 1.2 1.2 1.2h1.8v7.2H8.7c-.7 0-1.2.5-1.2 1.2s.5 1.2 1.2 1.2h7.1c.7 0 1.2-.5 1.2-1.2s-.5-1.2-1.2-1.2h-2.5V8.6h5.3c.7 0 1.2-.5 1.2-1.2s-.5-1.2-1.2-1.2zM12.9 21.9c-.9 0-1.6-.7-1.6-1.6s.7-1.6 1.6-1.6 1.6.7 1.6 1.6-.7 1.6-1.6 1.6z"/>
+    </svg>
+  </a>
+
+  <a href="https://www.instagram.com/bi_ya0.2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+</div>
+    </div>
+
+    <div class="hero__visual" data-reveal>
+      <div class="hero__frame">
+        <div class="hero__frame-bar">
+          <span></span><span></span><span></span>
+          <em>portrait.jsx</em>
+        </div>
+        <img
+          src="images/myimage.jpeg"
+          alt="Portrait of Shaiya Shamim, developer"
+          class="hero__img"
+          width="480" height="560">
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+    <span>scroll</span>
+    <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section__inner">
+    <h2 class="section__title">Who I am, in short</h2>
+
+    <div class="about__grid">
+      <div class="about__media" data-reveal>
+        <div class="about__photo-frame">
+          <img src="images/myimage.jpeg" alt="Shaiya Shamim working at a desk" loading="lazy" width="440" height="520">
+        </div>
+      </div>
+
+      <div class="about__content" data-reveal>
+        <p class="about__bio">
+          I'm a front-end who cares about the
+          small details — the transition that feels right, the layout
+          that breathes, the code that's easy to come back to six months
+          later. I like turning vague ideas into interfaces people
+          actually enjoy using.
+        </p>
+        <p class="about__bio">
+          When I'm not building for clients, I'm usually exploring new
+          tools, contributing to side projects, or refining this very
+          portfolio for the tenth time.
+        </p>
+
+        <ul class="about__facts">
+          <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>Software Engineering</li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Based in Karachi, Pakistan · Remote-friendly</li>
+          <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Open to freelance &amp; contract work</li>
+        </ul>
+
+        <!-- <div class="about__metrics">
+          <div class="metric">
+            <span class="metric__num" data-counter="10">0</span><span class="metric__plus">+</span>
+            <span class="metric__label">Projects Completed</span>
+          </div>
+          <div class="metric">
+            <span class="metric__num" data-counter="15">0</span><span class="metric__plus">+</span>
+            <span class="metric__label">Clients Worked With</span>
+          </div>
+        </div> -->
+
+        <div class="quality-cards">
+          <div class="quality-card">
+            <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i>
+            <h3>Problem Solver</h3>
+            <p>Breaks down complex requirements into simple, working solutions.</p>
+          </div>
+          <div class="quality-card">
+            <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+            <h3>Creative Thinker</h3>
+            <p>Finds interface solutions that feel obvious only in hindsight.</p>
+          </div>
+          <div class="quality-card">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            <h3>Fast Learner</h3>
+            <p>Picks up new stacks and tools quickly, without cutting corners.</p>
+          </div>
+          <div class="quality-card">
+            <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+            <h3>Team Player</h3>
+            <p>Communicates clearly and ships well with designers &amp; PMs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section section--alt" id="skills">
+  <div class="section__inner">
+    <h2 class="section__title">Tools I reach for</h2>
+
+    <!-- <div class="skills__terminal">
+      <div class="skills__terminal-bar">
+        <span></span><span></span><span></span>
+        <em>~/shaiya/skills.json</em>
+      </div> -->
+
+      <div class="skills__group" data-reveal>
+        <h3 class="skills__group-title"><span class="dot dot--green"></span>frontend</h3>
+        <div class="skill-row" data-skill="92">
+          <span class="skill-row__label"><i class="fa-brands fa-html5" aria-hidden="true"></i> HTML</span>
+          <div class="skill-row__track"><div class="skill-row__fill"></div></div>
+          <span class="skill-row__pct">0%</span>
+        </div>
+        <div class="skill-row" data-skill="88">
+          <span class="skill-row__label"><i class="fa-brands fa-css3-alt" aria-hidden="true"></i> CSS</span>
+          <div class="skill-row__track"><div class="skill-row__fill"></div></div>
+          <span class="skill-row__pct">0%</span>
+        </div>
+        <div class="skill-row" data-skill="85">
+          <span class="skill-row__label"><i class="fa-brands fa-js" aria-hidden="true"></i> JavaScript</span>
+          <div class="skill-row__track"><div class="skill-row__fill"></div></div>
+          <span class="skill-row__pct">0%</span>
+        </div>
+      </div>
+
+      <div class="skills__group" data-reveal>
+        <h3 class="skills__group-title"><span class="dot dot--orange"></span>tools</h3>
+        <div class="skills__circles">
+          <div class="skill-circle" data-skill="80">
+            <svg viewBox="0 0 120 120">
+              <circle class="skill-circle__track" cx="60" cy="60" r="52"></circle>
+              <circle class="skill-circle__fill" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="skill-circle__center">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+              <span>0%</span>
+            </div>
+            <p>GitHub</p>
+          </div>
+          <div class="skill-circle" data-skill="90">
+            <svg viewBox="0 0 120 120">
+              <circle class="skill-circle__track" cx="60" cy="60" r="52"></circle>
+              <circle class="skill-circle__fill" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="skill-circle__center">
+              <i class="fa-solid fa-code" aria-hidden="true"></i>
+              <span>0%</span>
+            </div>
+            <p>VS Code</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<!-- <section class="section" id="projects">
+  <div class="section__inner">
+    
+    <h2 class="section__title">Featured Projects</h2>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter projects">
+      <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter-btn" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+      <button class="filter-btn" data-filter="javascript" role="tab" aria-selected="false">JavaScript</button>
+    </div>
+
+    <!-- <div class="projects__grid" id="projectsGrid">
+     Project cards injected by JS from data, see script.js -->
+    <!-- </div> --> 
+  <!-- </div>
+</section> --> 
+
+<!-- Project Details Modal -->
+<!-- <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__panel">
+    <button class="modal__close" data-close-modal aria-label="Close project details"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <div class="modal__body" id="modalBody">
+      <!-- injected -->
+    <!-- </div>
+  </div>
+</div> -->
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section section--alt" id="experience">
+  <div class="section__inner">
+    
+    <h2 class="section__title">Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline__line" aria-hidden="true"></div>
+
+      <div class="timeline__item" data-reveal>
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <span class="timeline__date">2024 — Present</span>
+          <h3>Front-End Developer</h3>
+          <ul>
+            <li>Build and maintain component libraries used across 6+ client products.</li>
+            <li>Partner with designers to turn Figma files into responsive, accessible UI.</li>
+            
+          </ul>
+          <div class="timeline__tags">
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="section__inner">
+    <h2 class="section__title">What I can build for you</h2>
+
+    <div class="services__grid">
+      <div class="service-card" data-reveal>
+        <div class="service-card__icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+        <h3>Web Development</h3>
+        <p>End-to-end websites built with clean, maintainable code and best practices baked in from the start.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <div class="service-card__icon"><i class="fa-solid fa-object-ungroup" aria-hidden="true"></i></div>
+        <h3>UI/UX Design</h3>
+        <p>Turning Figma or Adobe XD designs into pixel-perfect, interactive experiences.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<!-- <section class="section section--alt" id="blog">
+  <div class="section__inner">
+    
+    <h2 class="section__title">Articles &amp; Notes</h2>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter articles">
+      <button class="filter-btn is-active" data-blog-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter-btn" data-blog-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+      <button class="filter-btn" data-blog-filter="career" role="tab" aria-selected="false">Career</button>
+      <button class="filter-btn" data-blog-filter="tools" role="tab" aria-selected="false">Tools</button>
+    </div>
+
+    <div class="blog__grid" id="blogGrid">
+       injected by JS -->
+    <!-- </div>
+  </div>
+</section>  -->
+
+<!-- ============ TESTIMONIALS ============ -->
+<!-- <section class="section testimonials" id="testimonials">
+  <div class="section__inner">
+
+    <h2 class="section__title">What clients say</h2>
+
+    <div class="testimonial-carousel" data-reveal>
+      <div class="testimonial-track" id="testimonialTrack">
+        injected by JS -->
+      <!-- </div>
+      <div class="testimonial-controls">
+        <button id="testPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+        <button id="testNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+</section>  -->
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="section__inner">
+  
+    <h2 class="section__title">Let's build something</h2>
+
+    <div class="contact__grid">
+    <form
+  class="contact__form"
+  id="contactForm"
+  action="https://formsubmit.co/shaya0138@gmail.com"
+  method="POST"
+  data-reveal
+>
+
+  <div class="form-row">
+
+    <div class="form-field">
+      <label for="cName">Name</label>
+      <input
+        type="text"
+        id="cName"
+        name="name"
+        placeholder="Your name"
+        autocomplete="name"
+        required
+      >
+      <span class="form-error" id="err-name"></span>
+    </div>
+
+    <div class="form-field">
+      <label for="cEmail">Email</label>
+      <input
+        type="email"
+        id="cEmail"
+        name="email"
+        placeholder="you@example.com"
+        autocomplete="email"
+        required
+      >
+      <span class="form-error" id="err-email"></span>
+    </div>
+
+  </div>
+
+  <div class="form-field">
+    <label for="cSubject">Subject</label>
+    <input
+      type="text"
+      id="cSubject"
+      name="subject"
+      placeholder="What's this about?"
+      required
+    >
+    <span class="form-error" id="err-subject"></span>
+  </div>
+
+  <div class="form-field">
+    <label for="cMessage">Message</label>
+    <textarea
+      id="cMessage"
+      name="message"
+      rows="5"
+      placeholder="Tell me about your project..."
+      required
+    ></textarea>
+    <span class="form-error" id="err-message"></span>
+  </div>
+
+  <!-- Email settings -->
+  <input
+    type="hidden"
+    name="_subject"
+    value="New Message from Shaiya's Portfolio"
+  >
+
+  <input
+    type="hidden"
+    name="_template"
+    value="table"
+  >
+
+  <input
+    type="hidden"
+    name="_captcha"
+    value="false"
+  >
+
+  <button type="submit" class="btn btn--primary btn--block">
+    <span class="btn__label">Send Message</span>
+    <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+  </button>
+
+  <p class="form-success" id="formSuccess" role="status">
+    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+    Message sent — I'll get back to you soon.
+  </p>
+
+</form>
+
+      <div class="contact__info" data-reveal>
+        <div class="info-card">
+          <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:shaya0138@gmail.com">shaya0138@gmail.com</a>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <div>
+            <h3>Location</h3>
+            <p>Karachi, Pakistan (Remote)</p>
+          </div>
+        </div>
+        <div class="info-card">
+          <i class="fa-solid fa-clock" aria-hidden="true"></i>
+          <div>
+            <h3>Response time</h3>
+            <p>Usually within 24 hours</p>
+          </div>
+        </div>
+        <div class="footer__social">
+  <a href="https://github.com/codebyshaya" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
+  </a>
+
+  <a href="https://www.fiverr.com/design_by_shaya" target="_blank" rel="noopener noreferrer" aria-label="Fiverr">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M18.6 6.2h-5.3v-2h1.8c.7 0 1.2-.5 1.2-1.1S15.8 2 15.1 2h-3.4c-.7 0-1.2.5-1.2 1.1v3.1H8.7c-.7 0-1.2.5-1.2 1.2s.5 1.2 1.2 1.2h1.8v7.2H8.7c-.7 0-1.2.5-1.2 1.2s.5 1.2 1.2 1.2h7.1c.7 0 1.2-.5 1.2-1.2s-.5-1.2-1.2-1.2h-2.5V8.6h5.3c.7 0 1.2-.5 1.2-1.2s-.5-1.2-1.2-1.2zM12.9 21.9c-.9 0-1.6-.7-1.6-1.6s.7-1.6 1.6-1.6 1.6.7 1.6 1.6-.7 1.6-1.6 1.6z"/>
+    </svg>
+  </a>
+
+  <a href="https://www.instagram.com/bi_ya0.2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME ============ -->
+<section class="section section--alt" id="resume">
+  <div class="section__inner">
+    <h2 class="section__title">Resume Overview</h2>
+
+    <div class="resume__grid">
+      <div class="resume-card" data-reveal>
+        <h3><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</h3>
+        <p class="resume-card__main">FSC </p>
+        <p class="resume-card__sub">Women Collage · 2023 – 2025</p>
+      </div>
+      <div class="resume-card" data-reveal>
+        <h3><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Experience</h3>
+        <p class="resume-card__main">Professional</p>
+        <p class="resume-card__sub">Front-end</p>
+      </div>
+      <div class="resume-card" data-reveal>
+        <h3><i class="fa-solid fa-code" aria-hidden="true"></i> Skills</h3>
+        <p class="resume-card__main">HTML · CSS · JavaScript</p>
+        <p class="resume-card__sub">VS Code workflow</p>
+      </div>
+      <div class="resume-card" data-reveal>
+        <h3><i class="fa-solid fa-certificate" aria-hidden="true"></i> Certifications</h3>
+        <p class="resume-card__main">Responsive Web Design</p>
+        <p class="resume-card__sub">freeCodeCamp</p>
+      </div>
+    </div>
+
+   <div class="resume__cta" data-reveal>
+  <a href="ShaiyaShamim_resume (2).pdf" class="btn btn--primary" id="resumeDownloadBtn">
+    <i class="fa-solid fa-download" aria-hidden="true"></i> Download Full Resume
+  </a>
+</div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="nav__logo-glyph">&lt;SS/&gt;</span>
+      <p>Front-end developer crafting clean, fast, accessible web experiences.</p>
+    </div>
+
+    <div class="footer__links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#services" data-nav>Services</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__contact">
+      <h4>Get in touch</h4>
+      <a href="mailto:shaya0138@gmail.com">shaya0138@gmail.com</a>
+     <div class="footer__social">
+  <a href="https://github.com/codebyshaya" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+    <i class="fa-brands fa-github" aria-hidden="true"></i>
+  </a>
+
+  <a href="https://www.fiverr.com/design_by_shaya" target="_blank" rel="noopener noreferrer" aria-label="Fiverr">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path fill="currentColor" d="M18.6 6.2h-5.3v-2h1.8c.7 0 1.2-.5 1.2-1.1S15.8 2 15.1 2h-3.4c-.7 0-1.2.5-1.2 1.1v3.1H8.7c-.7 0-1.2.5-1.2 1.2s.5 1.2 1.2 1.2h1.8v7.2H8.7c-.7 0-1.2.5-1.2 1.2s.5 1.2 1.2 1.2h7.1c.7 0 1.2-.5 1.2-1.2s-.5-1.2-1.2-1.2h-2.5V8.6h5.3c.7 0 1.2-.5 1.2-1.2s-.5-1.2-1.2-1.2zM12.9 21.9c-.9 0-1.6-.7-1.6-1.6s.7-1.6 1.6-1.6 1.6.7 1.6 1.6-.7 1.6-1.6 1.6z"/>
+    </svg>
+  </a>
+
+  <a href="https://www.instagram.com/bi_ya0.2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+  </a>
+</div>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Shaiya Shamim. All rights reserved.</p>
+    <p>Built with <i class="fa-solid fa-heart" aria-hidden="true"></i> and code.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
